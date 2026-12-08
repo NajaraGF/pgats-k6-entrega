@@ -1,0 +1,43 @@
+{
+  "mode": "closed",
+  "start": "2026-12-08T23:20:56.194Z",
+  "end": "2026-12-08T23:21:58.262Z",
+  "k6": "k6 v2.4.0 (commit/devel, go1.27.4, darwin/arm64)",
+  "node": "v24.11.1",
+  "platform": "darwin arm64",
+  "cpu": "Apple M1",
+  "cpuCount": 8,
+  "baseUrl": "http://127.0.0.1:3333",
+  "status": {
+    "code": 0,
+    "signal": null
+  },
+  "sourceHashes": {
+    "src/app.js": "8c7a521fad341af732fd92bc29d949a88d5b54880fbb4ef91c5b45cc3f97428b",
+    "src/middlewares/auth.js": "f5d630969e2b3529e130ba7d685d5013b44782e9a119fe95d60705a4aa78b58e",
+    "src/middlewares/errors.js": "e66d6337ff9585dc7dd57b6cc00a6876a80ab1e740c5fd01f96d635a6c6e1d90",
+    "src/middlewares/requestRate.js": "f472b138a38f14fe5345fbfe0737f598aefdaf1cb23e7da576c109d89c4e1fb7",
+    "src/server.js": "8248ef26d7406564f4389f62de8737dbc43679c472434d7b1a04be41de43f2ba",
+    "src/services/requestRateMonitor.js": "12d1e8930688df5089193ad5e568f7e344fe85b8d1f27de29377e5c110063dc5",
+    "src/storage/db.js": "dbe614d2c9b04cebaf399ca1c05ba0342774b2778e8cff129652d46044effc93",
+    "src/utils/performance.js": "ce8536e7b33accb96aa4621e6b1f5871a603814f2b0a8be3428034990b4253c1",
+    "test/k6/closed.js": "9dcfd5cd2c5386ee4f020e2c4353afd57bd21c8ec42220577e58970e9fae6656",
+    "test/k6/config/options.js": "32757a24912c93566faf5cbe938d4709d250ad1695f798efbf16e0b2aff1deae",
+    "test/k6/data/usuarios.json": "0ac8ab4becc98b4091d6a2918ea264914b59279936781da9e49d401676415435",
+    "test/k6/helpers/data.js": "a95ef7c5f20356de1b87086d18dac86da7fe9fddd038438da16316ab7076da29",
+    "test/k6/helpers/http.js": "472326ed3e848799fec980680e056afcb2a57cb34a078863ad8514b15f7884b2",
+    "test/k6/helpers/setup.js": "00c2ef72a52933107ac1b93820dab0a5e6e06fec3a5954f3db2c1eda03a27d04",
+    "test/k6/helpers/summary.js": "752c78baf6b0a9e3a33c6f74fce3a9338e435b3a07f5648927f8c2dbc9d4ea41",
+    "test/k6/open.js": "030df93d5adcd3ff86707a5bd751ebbceccc025b07268ea975c1b63b856d609f",
+    "test/k6/package.json": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+    "test/k6/scenarios/journey.js": "8fdd00ea1bed941a2f30685b91c2e6a0ea06bef87072f075df5256ea189625a6",
+    "test/k6/smoke.js": "3990bf6c156df25e25c7a23778339a72f9bffb36f5f8c7cb37bfacc949ee3a87"
+  },
+  "configuration": {
+    "VUS": "(padrão do código)",
+    "RATE": "(padrão do código)",
+    "PREALLOCATED_VUS": "(padrão do código)",
+    "MAX_VUS": "(padrão do código)",
+    "THINK_TIME": "(padrão do código)"
+  }
+}
