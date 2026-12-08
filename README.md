@@ -121,20 +121,6 @@ Em `src/utils/performance.js`, a API original prevê perfis de lentidão e erros
 
 Os thresholds permanecem no SLO do enunciado. O teste aberto pode terminar com código 99 porque encontrou degradação. Isso é diferente de falha de instalação, erro de sintaxe ou API indisponível. Não relaxe os limites para ocultar o problema. Avalie métricas e logs.
 
-## Checklist antes da entrega
-
-- [ ] Executar `npm ci` e `npm test` em uma cópia limpa.
-- [ ] Executar smoke e modelo fechado; investigar qualquer falha inesperada.
-- [ ] Executar modelo aberto e revisar amostras, carga atingida e evidências do bônus.
-- [ ] Abrir o HTML real e verificar que os gráficos carregam.
-- [ ] Publicar código e a pasta da execução escolhida em um repositório GitHub público da autora.
-- [ ] Abrir a URL do repositório em janela anônima, sem login.
-- [ ] Clonar esse repositório em outra pasta e seguir este README para reproduzir a execução.
-- [ ] Atualizar a seção de estado deste README com os resultados realmente validados.
-- [ ] Enviar na plataforma a URL pública, o arquivo `dashboard.html` e o documento `evidencias.md` do bônus, se comprovado.
-
-Prazo informado no enunciado: 13/12/2026 às 23:59:59. Não enviar somente localhost, um caminho do computador ou a URL do repositório original do professor.
-
 ## Referências
 
 - [Web dashboard nativo do k6](https://grafana.com/docs/k6/latest/results-output/web-dashboard/)
